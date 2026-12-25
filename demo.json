@@ -1,0 +1,5 @@
+[
+ {"source":"Synthetic example A","location":"Table 1","note":"INT8 matrix accelerator uses SRAM tiling to reduce memory traffic during inference.","node":"28 nm","precision":"INT8","workload":"matrix multiplication","measurement":"simulation"},
+ {"source":"Synthetic example B","location":"Section 2","note":"Sparse accelerator skips zero weights during convolution inference. Memory traffic includes sparse indices.","precision":"INT4","workload":"convolution","measurement":"simulation"},
+ {"source":"Synthetic example C","location":"Figure 3","note":"Clock gating disables idle registers in the multiplier pipeline.","node":"28 nm","precision":"INT8","measurement":"synthesis"}
+]
